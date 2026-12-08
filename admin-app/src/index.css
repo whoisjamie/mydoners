@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f7f4f2;
+  color: #1c1917;
+}
+
+input,
+textarea,
+select {
+  color: #1c1917;
+  background-color: #ffffff;
+  /* iOS Safari/WKWebView auto-zooms the page on focus when a field's
+     font-size is under 16px — see mini-app/src/index.css for the same fix. */
+  font-size: 16px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #a8a29e;
+}

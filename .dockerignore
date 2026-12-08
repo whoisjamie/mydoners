@@ -1,0 +1,22 @@
+node_modules
+**/node_modules
+.git
+**/dist
+**/build
+android-kds
+**/*.log
+# Environment files may contain bot tokens, database passwords, and signing
+# secrets. Exclude every variant (.env.prod, .env.local, .env.production,
+# etc.) while keeping intentionally fake templates in the build context.
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Package-registry credentials and private keys never belong in an image
+# build context, even when a Dockerfile does not currently COPY them.
+**/.npmrc
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
